@@ -1,5 +1,13 @@
 # Quartz Image Captions
 
+> **移転のお知らせ / Development has moved**
+>
+> [quartz-image-captions の開発・保守先](https://github.com/hyodoarch/Quartz5Plugins/tree/main/plugins/quartz-image-captions) ・ [導入方法と設定例](https://github.com/hyodoarch/Quartz5Plugins/blob/main/docs/plugins/quartz-image-captions.md)
+>
+> 今後の更新は [hyodoarch/Quartz5Plugins](https://github.com/hyodoarch/Quartz5Plugins) で行います。既存の設定は表示位置やオプションを残し、取得元を変更してください。以下は移転前の記録です。
+>
+> For updates, use the plugin linked above. This repository preserves the earlier code and history.
+
 Quartz v5 transformer compatible with the notation used by the Obsidian community plugin **Image Captions**.
 
 The plugin is designed to run **after** Quartz's `obsidian-flavored-markdown` transformer. Quartz first resolves the Obsidian image embed, then this plugin wraps captioned images in semantic `<figure>` / `<figcaption>` HTML.
